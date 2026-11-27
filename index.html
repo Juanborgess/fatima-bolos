@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fátima Bolos Artesanais | Sabor e Amor</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#inicio" class="nav__logo">
+                <img src="./assets/logo.png" alt="Fátima Bolos">
+                </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#inicio" class="nav__link active-link">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#destaques" class="nav__link">Destaques</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#cardapio" class="nav__link">Cardápio</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contato" class="nav__link">Contato</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="ri-close-line"></i>
+                </div>
+            </div>
+
+            <div class="nav__buttons">
+                <a href="https://wa.me/5591992570431" class="button-ghost" target="_blank">
+                    Pedir Agora <i class="ri-whatsapp-line"></i>
+                </a>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="ri-menu-line"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="home section" id="inicio">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <span class="home__subtitle">Bem-vindo à Fátima Bolos</span>
+                    <h1 class="home__title">
+                        Sabor que traz <br>
+                        Memórias <span class="highlight-text">Doces</span>
+                    </h1>
+                    <p class="home__description">
+                        Bolos artesanais feitos com ingredientes selecionados e muito carinho. 
+                        Transforme seu café da tarde em um momento inesquecível.
+                    </p>
+
+                    <div class="home__buttons">
+                        <a href="#cardapio" class="button">
+                            Ver Cardápio
+                        </a>
+                        <a href="https://wa.me/5591992570431" class="button-link" target="_blank">
+                            Falar no WhatsApp <i class="ri-arrow-right-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="home__img-wrapper">
+                    <img src="./assets/bolo-de-cenoura-ai.png" alt="Bolo de Chocolate Destaque" class="home__img floating">
+                    
+                    <div class="home__badge">
+                        <span class="badge__title">100%</span>
+                        <span class="badge__subtitle">Artesanal</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="popular section" id="destaques">
+            <h2 class="section__title">Os Mais Pedidos</h2>
+            <span class="section__subtitle">As estrelas da nossa cozinha</span>
+
+            <div class="popular__container container grid">
+                
+                <article class="popular__card">
+                    <img src="./assets/bolo-de-chocolate.png" alt="Bolo de Chocolate" class="popular__img">
+                    
+                    <div class="popular__data">
+                        <h3 class="popular__title">Chocolate Supremo</h3>
+                        <p class="popular__description">
+                            Massa fofinha de cacau 50% com cobertura generosa de brigadeiro artesanal.
+                        </p>
+                        
+                        <a href="https://wa.me/5591992570431?text=Quero%20saber%20mais%20sobre%20o%20Bolo%20de%20Chocolate" class="popular__button" target="_blank">
+                            Peça no WhatsApp <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="popular__card">
+                    <img src="./assets/dois-amores.png" alt="Bolo Dois Amores" class="popular__img">
+                    
+                    <div class="popular__data">
+                        <h3 class="popular__title">Dois Amores</h3>
+                        <p class="popular__description">
+                            A união perfeita: metade brigadeiro tradicional, metade leite ninho cremoso.
+                        </p>
+                        
+                        <a href="https://wa.me/5591992570431?text=Quero%20saber%20mais%20sobre%20o%20Bolo%20Dois%20Amores" class="popular__button" target="_blank">
+                            Peça no WhatsApp <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="popular__card">
+                    <img src="./assets/cenoura-com-cobertura.png" alt="Bolo de Cenoura" class="popular__img">
+                    
+                    <div class="popular__data">
+                        <h3 class="popular__title">Cenoura Vulcão</h3>
+                        <p class="popular__description">
+                            O clássico caseiro com aquela cobertura de chocolate que escorre no prato.
+                        </p>
+                        
+                        <a href="https://wa.me/5591992570431?text=Quero%20saber%20mais%20sobre%20o%20Bolo%20de%20Cenoura" class="popular__button" target="_blank">
+                            Peça no WhatsApp <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="about section" id="sobre">
+            <div class="about__container container grid">
+                
+                <div class="about__img-wrapper">
+                    <img src="./assets/logo.png" alt="Fátima Bolos Artesanais" class="about__img">
+                </div>
+
+                <div class="about__data">
+                    <h2 class="section__title about__title">Nossa História</h2>
+                    <span class="section__subtitle">Amor em cada fatia</span>
+
+                    <p class="about__description">
+                        Olá! Eu sou a Fátima. Acredito que um bolo não é apenas farinha e açúcar, é <b>memória afetiva</b>. 
+                        Cada receita carrega a tradição da cozinha caseira, feita para transformar seus momentos simples em celebrações inesquecíveis.
+                    </p>
+
+                    <blockquote class="about__quote">
+                        <i class="ri-double-quotes-l quote-icon"></i>
+                        Cozinhar é um jeito de amar os outros. Aqui, cada detalhe é pensado para arrancar um sorriso seu.
+                    </blockquote>
+
+                    <div class="about__details">
+                        <p class="about__detail">
+                            <i class="ri-checkbox-circle-fill about__icon"></i> 
+                            Ingredientes Selecionados
+                        </p>
+                        <p class="about__detail">
+                            <i class="ri-checkbox-circle-fill about__icon"></i> 
+                            Produção 100% Artesanal
+                        </p>
+                        <p class="about__detail">
+                            <i class="ri-checkbox-circle-fill about__icon"></i> 
+                            Feito no dia da entrega
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu section" id="cardapio">
+            <h2 class="section__title">Nosso Cardápio</h2>
+            <span class="section__subtitle">Escolha sua delícia</span>
+
+            <div class="menu__container container grid">
+                
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/laranja.png" alt="Bolo de Laranja" class="menu__img">
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Bolo de Laranja</h3>
+                        <p class="menu__description">Feito com suco natural da fruta. Simples e perfeito.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Bolo%20de%20Laranja" class="menu__button">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/bolo-de-cenoura-ai.png" alt="Cenoura Zero Lactose" class="menu__img">
+                        <span class="menu__badge">Zero Lactose</span>
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Cenoura Fit</h3>
+                        <p class="menu__description">Sabor clássico, totalmente livre de lactose.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Bolo%20de%20Cenoura%20Zero%20Lactose" class="menu__button" target="_blank">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/red-velvet.png" alt="Red Velvet" class="menu__img">
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Red Velvet</h3>
+                        <p class="menu__description">Massa aveludada vermelha com mousse de leite ninho.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Red%20Velvet" class="menu__button" target="_blank">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/bolo-de-milho.png" alt="Bolo de Milho" class="menu__img">
+                        <span class="menu__badge">Sem Glúten</span>
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Milho Cremoso</h3>
+                        <p class="menu__description">Zero glúten e zero lactose. O sabor da fazenda.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Bolo%20de%20Milho" class="menu__button" target="_blank">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/limão.png" alt="Bolo de Limão" class="menu__img">
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Limão Suave</h3>
+                        <p class="menu__description">Equilíbrio perfeito entre o doce e o azedinho do mousse.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Bolo%20de%20Limão" class="menu__button" target="_blank">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="menu__card">
+                    <div class="menu__img-wrapper">
+                        <img src="./assets/bolo-de-coco.png" alt="Bolo de Coco" class="menu__img">
+                    </div>
+                    <div class="menu__data">
+                        <h3 class="menu__title">Coco Gelado</h3>
+                        <p class="menu__description">Cobertura cremosa de beijinho e muito coco ralado.</p>
+                        <a href="https://wa.me/5591992570431?text=Quero%20o%20Bolo%20de%20Coco" class="menu__button" target="_blank">
+                            <i class="ri-whatsapp-line"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="testimonials section" id="depoimentos">
+            <h2 class="section__title">Clientes Felizes</h2>
+            <span class="section__subtitle">Quem provou, aprovou!</span>
+
+            <div class="testimonials__container container grid">
+                
+                <div class="testimonial__card">
+                    <div class="testimonial__header">
+                        <img src="./assets/Depoimento-1.png" alt="Cliente" class="testimonial__img">
+                        <div class="testimonial__info">
+                            <h3 class="testimonial__name">Elda Coutinho</h3>
+                            <span class="testimonial__client">Cliente Fiel</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+
+                    <p class="testimonial__description">
+                        "Gente esse bolo é muito gostoso, amei! De limãop, bem suave e macio! Tudo de bom!"
+                    </p>
+                </div>
+
+                <div class="testimonial__card">
+                    <div class="testimonial__header">
+                        <img src="./assets/depoimento-2.png" alt="Cliente" class="testimonial__img">
+                        <div class="testimonial__info">
+                            <h3 class="testimonial__name">Marcilene</h3>
+                            <span class="testimonial__client">Aquele Cafezinho da tarde com um bolo delicioso</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+
+                    <p class="testimonial__description">
+                        "O capricho na embalagem e o sabor caseiro me conquistaram. A Fátima é super atenciosa. Recomendo de olhos fechados."
+                    </p>
+                </div>
+
+                <div class="testimonial__card">
+                    <div class="testimonial__header">
+                        <img src="./assets/depoimento-3.png" alt="Cliente" class="testimonial__img">
+                        <div class="testimonial__info">
+                            <h3 class="testimonial__name">Jack Laurepa</h3>
+                            <span class="testimonial__client">Amante de Chocolate</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__stars">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+
+                    <p class="testimonial__description">
+                        "Bateu aquela vonatade de comer um bolinho, daí pensei, uma hora dessa tá difícil, mas fui no ifood e achei a Fátima e e achei o melhor bolo que eue já provei!"
+                    </p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <img src="./assets/logo.png" alt="Logo" class="footer__logo-img">
+                    Fátima Bolos
+                </a>
+                <p class="footer__description">
+                    Transformando ingredientes simples <br> 
+                    em memórias inesquecíveis.
+                </p>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Links Rápidos</h3>
+                <ul class="footer__links">
+                    <li><a href="#inicio" class="footer__link">Início</a></li>
+                    <li><a href="#cardapio" class="footer__link">Cardápio</a></li>
+                    <li><a href="#sobre" class="footer__link">Sobre Nós</a></li>
+                    <li><a href="#depoimentos" class="footer__link">Avaliações</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Contato</h3>
+                <ul class="footer__info">
+                    <li class="footer__item">
+                        <i class="ri-whatsapp-line"></i> (91) 99257-0431
+                    </li>
+                    <li class="footer__item">
+                        <i class="ri-mail-line"></i> fatimasousa220969@gmail.com
+                    </li>
+                    <li class="footer__item">
+                        <i class="ri-map-pin-line"></i> Castanhal - PA
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Siga-nos</h3>
+                <div class="footer__social">
+                    <a href="https://www.instagram.com/bolosartesanais_da_fatima" target="_blank" class="footer__social-link">
+                        <i class="ri-instagram-line"></i>
+                    </a>
+                    <a href="https://wa.me/5591992570431" target="_blank" class="footer__social-link">
+                        <i class="ri-whatsapp-fill"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <span class="footer__copy">
+            &copy; 2026 Fátima Bolos Artesanais. Todos os direitos reservados.
+        </span>
+    </footer>
+
+    <a href="https://wa.me/5591992570431?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20um%20pedido." class="whatsapp-float" target="_blank">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

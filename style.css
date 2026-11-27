@@ -1,0 +1,847 @@
+/* --- Variáveis Globais (Design System) --- */
+:root {
+    --primary-color: #e91e63;       
+    --primary-hover: #d81b60;       
+    --primary-light: #fce4ec;       
+    
+    --text-dark: #2d3436;           
+    --text-medium: #636e72;         
+    --white: #ffffff;
+    --off-white: #fdfbf7;           
+    
+    /* Tipografia */
+    --font-body: 'Poppins', sans-serif;
+    --font-script: 'Great Vibes', cursive; 
+    
+    /* Efeitos */
+    --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
+    --shadow-md: 0 10px 30px rgba(233, 30, 99, 0.15); 
+    --radius: 12px;                 
+    --transition: all 0.3s ease;    
+}
+
+/* --- Reset Moderno --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px; /* Base para rem */
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--off-white);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden; /* Evita rolagem horizontal indesejada */
+}
+
+/* Utilitários Básicos */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* --- HEADER & NAV --- */
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: transparent;
+    transition: var(--transition);
+}
+
+/* Classe que o JS vai adicionar ao rolar a página */
+.header.scroll-header {
+    background-color: rgba(255, 255, 255, 0.8); /* Fundo translúcido */
+    backdrop-filter: blur(12px); /* Efeito de vidro */
+    box-shadow: var(--shadow-sm);
+}
+
+.nav {
+    height: 4.5rem; /* ~72px */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav__logo img {
+    width: 50px; /* Ajuste conforme necessário */
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.nav__logo:hover img {
+    transform: rotate(10deg); /* Pequena brincadeira ao passar o mouse */
+}
+
+.nav__buttons {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+}
+
+.nav__toggle, .nav__close {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    cursor: pointer;
+    display: none; /* Escondido no desktop por padrão */
+}
+
+/* --- Botão Estilo "Ghost" (Borda apenas) --- */
+.button-ghost {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 50px; /* Redondo estilo pílula */
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.button-ghost:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* --- CONFIGURAÇÕES GERAIS DE SEÇÃO --- */
+.section {
+    padding: 7rem 0 2rem;
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+/* --- BOTÃO PRIMÁRIO (Sólido) --- */
+.button {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 1.75rem;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: var(--transition);
+    box-shadow: 0 8px 24px rgba(233, 30, 99, 0.25);
+}
+
+.button:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(233, 30, 99, 0.35);
+}
+
+/* --- BOTÃO SECUNDÁRIO (Link) --- */
+.button-link {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.25rem;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.button-link:hover {
+    color: var(--primary-color);
+    column-gap: 0.5rem; /* Efeito de seta se movendo */
+}
+
+/* --- HERO SECTION (HOME) --- */
+.home__container {
+    row-gap: 4rem;
+    align-items: center; /* Centraliza verticalmente texto e imagem */
+}
+
+.home__subtitle {
+    display: block;
+    font-size: 1.75rem; /* Aumentei de 1.2rem para 1.75rem */
+    color: var(--primary-color);
+    font-family: var(--font-script); /* Fonte cursiva */
+    margin-bottom: 0.75rem; /* Um pouquinho mais de espaço embaixo */
+}
+
+.home__title {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+}
+
+.highlight-text {
+    color: var(--primary-color);
+    font-family: var(--font-script);
+    font-size: 3.5rem; /* Destaca a palavra "Doces" */
+    font-weight: 400;
+}
+
+.home__description {
+    margin-bottom: 2.5rem;
+    color: var(--text-medium);
+    padding-right: 2rem; /* Evita linhas muito longas */
+}
+
+.home__buttons {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+/* Área da Imagem */
+.home__img-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+}
+
+.home__img {
+    width: 350px;
+    filter: drop-shadow(0 20px 40px rgba(0,0,0,0.2)); /* Sombra realista na imagem PNG */
+}
+
+/* Badge Flutuante (Selo) */
+.home__badge {
+    position: absolute;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    padding: 1rem 1.5rem;
+    border-radius: 1rem;
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.5);
+    animation: float 4s ease-in-out infinite reverse; /* Flutua inverso à imagem */
+}
+
+.badge__title {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.badge__subtitle {
+    font-size: 0.9rem;
+    color: var(--text-dark);
+}
+
+/* --- ANIMAÇÃO DE FLUTUAÇÃO --- */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); } /* Sobe 20px */
+    100% { transform: translateY(0); }
+}
+
+.floating {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* --- TÍTULOS DE SEÇÃO (Padrão para todas) --- */
+.section__title {
+    font-size: 2.25rem;
+    color: var(--text-dark);
+    text-align: center;
+    margin-bottom: 0.25rem;
+}
+
+.section__subtitle {
+    display: block;
+    font-size: 2.5rem; /* Aumentei bastante para ficar legível */
+    color: var(--primary-color);
+    text-align: center;
+    font-family: var(--font-script);
+    margin-bottom: 3rem;
+    line-height: 1.3; /* Melhora a leitura */
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.05); /* Uma sombra leve para destacar do fundo */
+}
+
+/* --- CARDS DE DESTAQUE --- */
+.popular__container {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    padding-bottom: 2rem;
+}
+
+.popular__card {
+    background-color: var(--white);
+    border-radius: 1.5rem; /* Bordas bem redondinhas */
+    padding: 1rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.popular__card:hover {
+    box-shadow: var(--shadow-md); /* Sombra rosa ao passar o mouse */
+    transform: translateY(-8px); /* Card sobe um pouquinho */
+}
+
+.popular__img {
+    width: 100%;
+    height: 220px; /* Altura fixa para alinhar tudo */
+    object-fit: cover;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+}
+
+.popular__data {
+    padding: 0 0.5rem 0.5rem;
+}
+
+.popular__title {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.popular__description {
+    font-size: 0.9rem;
+    color: var(--text-medium);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+/* Botão menor dentro do card */
+.popular__button {
+    display: inline-flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.popular__button:hover {
+    color: var(--primary-hover);
+    transform: translateX(5px); /* Move levemente para a direita */
+}
+
+/* --- SEÇÃO SOBRE --- */
+.about {
+    background-color: var(--white); /* Fundo branco para destacar */
+}
+
+.about__container {
+    row-gap: 3rem;
+}
+
+.about__img-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.about__img {
+    width: 280px;
+    border-radius: 2rem; /* Bordas arredondadas */
+    box-shadow: var(--shadow-md);
+    transform: rotate(-3deg); /* Leve inclinação para dar charme */
+    border: 4px solid var(--white); /* Borda branca grossa estilo foto antiga */
+    transition: var(--transition);
+}
+
+.about__img:hover {
+    transform: rotate(0) scale(1.05); /* Efeito ao passar o mouse */
+}
+
+.about__data {
+    text-align: center;
+}
+
+.about__title {
+    text-align: center; /* Garante que o título fique no meio no mobile */
+}
+
+.about__description {
+    margin-bottom: 2rem;
+    color: var(--text-medium);
+    text-align: center; /* Texto centralizado no mobile fica mais bonito */
+}
+
+/* Estilo da Citação */
+.about__quote {
+    background-color: var(--primary-light);
+    padding: 2.5rem 1.5rem 1.5rem; /* Aumentei o topo para 2.5rem para o texto descer */
+    border-radius: 1rem;
+    border-left: 4px solid var(--primary-color);
+    margin-bottom: 2rem;
+    position: relative;
+    font-style: italic;
+    color: var(--text-dark);
+}
+
+.quote-icon {
+    font-size: 2.5rem; /* Aumentei um pouquinho para ficar mais imponente */
+    color: var(--primary-color);
+    position: absolute;
+    top: -1.25rem; /* Sobe o ícone para ficar bem na linha da borda */
+    left: 1rem;
+    background-color: var(--primary-light);
+    padding: 0 0.5rem;
+    border-radius: 50%; /* Opcional: deixa o fundo do ícone redondinho se quiser */
+}
+
+/* Lista de Detalhes (Checkmarks) */
+.about__details {
+    display: grid;
+    gap: 1rem;
+    justify-content: center; /* Centraliza a lista */
+}
+
+.about__detail {
+    display: flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.about__icon {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+}
+
+/* --- SEÇÃO CARDÁPIO --- */
+.menu__container {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Cards um pouco menores para caber mais */
+    gap: 2rem;
+    padding-bottom: 3rem;
+}
+
+.menu__card {
+    background-color: var(--white);
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: relative; /* Para posicionar o botão depois */
+    overflow: hidden; /* Garante que nada saia das bordas */
+}
+
+.menu__card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px);
+}
+
+/* Área da Imagem */
+.menu__img-wrapper {
+    position: relative; /* Para posicionar o badge */
+    height: 200px;
+    overflow: hidden;
+    border-radius: 1.5rem 1.5rem 0 0;
+}
+
+.menu__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.menu__card:hover .menu__img {
+    transform: scale(1.1); /* Zoom suave na imagem ao passar o mouse */
+}
+
+/* Badge (Etiqueta Zero Lactose/Glúten) */
+.menu__badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Conteúdo do Card */
+.menu__data {
+    padding: 1.5rem;
+}
+
+.menu__title {
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    margin-bottom: 0.5rem;
+}
+
+.menu__description {
+    font-size: 0.85rem;
+    color: var(--text-medium);
+    margin-bottom: 1.5rem; /* Espaço garantido entre o texto e o botão */
+    line-height: 1.4;
+}
+
+/* Botão de Pedido */
+.menu__button {
+    /* Truque para alinhar à direita sem usar position absolute */
+    display: flex; 
+    margin-left: auto; /* Empurra para a direita */
+    
+    position: relative; /* Garante que ele respeite o fluxo */
+    background-color: var(--primary-color);
+    color: var(--white);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    box-shadow: 0 4px 12px rgba(233, 30, 99, 0.4);
+    transition: var(--transition);
+}
+
+.menu__button:hover {
+    background-color: var(--primary-hover);
+    transform: scale(1.1) rotate(15deg);
+}
+
+/* --- DEPOIMENTOS --- */
+.testimonials__container {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.testimonial__card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    border: 1px solid rgba(0,0,0,0.02);
+}
+
+.testimonial__card:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-5px); /* Efeito de levitação leve */
+}
+
+/* Cabeçalho do Card (Foto + Nome) */
+.testimonial__header {
+    display: flex;
+    align-items: center;
+    column-gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.testimonial__img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* Deixa a foto redonda */
+    object-fit: cover;
+    border: 2px solid var(--primary-light);
+}
+
+.testimonial__name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin-bottom: 0.25rem;
+}
+
+.testimonial__client {
+    font-size: 0.85rem;
+    color: var(--text-medium);
+}
+
+/* Estrelas */
+.testimonial__stars {
+    color: #ffc107; /* Cor Dourada/Amarela */
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.testimonial__description {
+    font-size: 0.95rem;
+    color: var(--text-medium);
+    font-style: italic; /* Texto em itálico para parecer fala */
+    line-height: 1.5;
+}
+
+/* --- RODAPÉ --- */
+.footer {
+    background-color: var(--text-dark); /* Fundo escuro */
+    color: var(--off-white);
+    padding: 4rem 0 2rem;
+    margin-top: 4rem;
+}
+
+.footer__container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 3rem;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    column-gap: 0.5rem;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.footer__logo-img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.footer__description {
+    font-size: 0.9rem;
+    color: #b2bec3; /* Cinza claro */
+}
+
+.footer__title {
+    font-size: 1.1rem;
+    color: var(--white);
+    margin-bottom: 1rem;
+}
+
+.footer__links, .footer__info {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.75rem;
+}
+
+.footer__link {
+    color: #b2bec3;
+    transition: var(--transition);
+}
+
+.footer__link:hover {
+    color: var(--primary-color);
+    transform: translateX(5px); /* Move levemente para a direita */
+}
+
+.footer__item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #b2bec3;
+    font-size: 0.9rem;
+}
+
+/* Redes Sociais */
+.footer__social {
+    display: flex;
+    column-gap: 1rem;
+}
+
+.footer__social-link {
+    background-color: rgba(255,255,255,0.1);
+    padding: 0.5rem;
+    border-radius: 50%;
+    color: var(--white);
+    font-size: 1.25rem;
+    display: flex;
+    transition: var(--transition);
+}
+
+.footer__social-link:hover {
+    background-color: var(--primary-color);
+    transform: translateY(-3px);
+}
+
+.footer__copy {
+    display: block;
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #636e72;
+}
+
+/* --- WHATSAPP FLUTUANTE (Pulse Animation) --- */
+.whatsapp-float {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: #25D366; /* Verde oficial do WhatsApp */
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: var(--transition);
+    animation: pulse 2s infinite; /* Animação infinita */
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    text-decoration: none;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* --- CLASSE PARA ANIMAÇÃO DE SCROLL (Scroll Reveal) --- */
+/* Os elementos começarão invisíveis e descerão */
+.reveal-element {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+/* Quando o JS adicionar essa classe, eles aparecem */
+.active-reveal {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- RESPONSIVIDADE DO MENU (Mobile First) --- */
+@media screen and (max-width: 768px) {
+    .nav__menu {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Escondido para a direita */
+        background-color: var(--white);
+        width: 80%;
+        height: 100%;
+        box-shadow: -2px 0 4px rgba(0,0,0,0.1);
+        padding: 4rem 2rem;
+        transition: var(--transition);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .show-menu {
+        right: 0; /* JS vai adicionar essa classe para mostrar o menu */
+    }
+
+    .nav__list {
+        display: flex;
+        flex-direction: column;
+        row-gap: 2rem;
+    }
+
+    .nav__link {
+        color: var(--text-dark);
+        font-weight: 500;
+        font-size: 1.1rem;
+        transition: color 0.3s;
+    }
+
+    .nav__link:hover {
+        color: var(--primary-color);
+    }
+
+    .nav__close, .nav__toggle {
+        display: block; /* Mostra os ícones no mobile */
+    }
+
+    .nav__close {
+        position: absolute;
+        top: 1rem;
+        right: 1.5rem;
+        font-size: 2rem;
+        color: var(--primary-color);
+    }
+}
+
+/* --- DESKTOP (Telas maiores que 768px) --- */
+@media screen and (min-width: 769px) {
+    .nav__list {
+        display: flex;
+        column-gap: 2.5rem;
+    }
+
+    .nav__link {
+        color: var(--text-dark);
+        font-weight: 500;
+        position: relative;
+    }
+
+    /* Efeito de sublinhado animado */
+    .nav__link::after {
+        content: '';
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background-color: var(--primary-color);
+        transition: width 0.3s;
+    }
+
+    .nav__link:hover::after {
+        width: 100%;
+    }
+
+    .nav__link:hover {
+        color: var(--primary-color);
+    }
+}
+
+/* --- RESPONSIVIDADE (Tablets e Desktop) --- */
+@media screen and (min-width: 768px) {
+    .home__container {
+        grid-template-columns: repeat(2, 1fr); /* 2 Colunas */
+        padding-top: 2rem;
+    }
+    
+    .home__img {
+        width: 450px; /* Imagem maior no desktop */
+    }
+    
+    .home__title {
+        font-size: 3.5rem; /* Título gigante */
+    }
+    
+    .highlight-text {
+        font-size: 4.5rem;
+    }
+}
+
+/* --- RESPONSIVIDADE (Desktop) --- */
+@media screen and (min-width: 768px) {
+    .about__container {
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+    }
+
+    .about__data, .about__title, .about__description {
+        text-align: left; /* No desktop, alinha tudo à esquerda */
+    }
+
+    .about__details {
+        justify-content: flex-start; /* Alinha lista à esquerda no desktop */
+    }
+}
